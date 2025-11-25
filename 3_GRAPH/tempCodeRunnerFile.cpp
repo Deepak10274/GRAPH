@@ -1,0 +1,1 @@
+    // adhmat[v][u]=weight;
